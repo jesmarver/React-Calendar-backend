@@ -1,7 +1,7 @@
 const { response, request } = require('express');
 const jwt = require('jsonwebtoken');
 
-const valdateJWT = (req = request, res = response, next) => {
+const validateJWT = (req = request, res = response, next) => {
 
     // x-token headers
     const token = req.header('x-token');
@@ -34,5 +34,5 @@ const valdateJWT = (req = request, res = response, next) => {
 
 
 module.exports = {
-    valdateJWT
+    validateJWT
 }
