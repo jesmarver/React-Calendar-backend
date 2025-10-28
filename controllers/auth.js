@@ -86,11 +86,15 @@ const loginUser = async (req, res = response) => {
 const revalidateToken = async (req, res = response) => {
     const { uid, name } = req;
 
+    console.log({ uid, name });
+
     const token = await generateJWT(uid, name);
 
     res.json({
         ok: true,
-        token
+        token,
+        uid,
+        name
     })
 }
 

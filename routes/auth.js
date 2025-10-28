@@ -32,7 +32,7 @@ router.post(
     loginUser,
 );
 
-router.get('/renew', validateFields, revalidateToken);
+router.get('/renew', validateJWT, revalidateToken);
 
 module.exports = router;
 
